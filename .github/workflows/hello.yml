@@ -1,11 +1,22 @@
-# workflow
-# should have name
+# workflow [no indentation required for naming the workflow]
+name: Hello  
 
-# jobs
-# should be inside the workfow
+# on tells when the workflows should run (give indentation by tab)
+on: 
+  workflow_dispatch:  
 
-# steps
-# should be inside the job
+# jobs should be inside the workfow do, there can be one or more jobs, hence we write jobs
+# jobs is an object so need indentation
+jobs:
+  # 1st jobs give indentation
+  say-hello:
+    # creates an ephermal container with ubuntu running
+    runs-on: ubuntu-latest
+    # that ephermal container will have steps to execute, hence name those steps and use run: run has cmd
+    steps:
+      - name: Say hello to everyone
+        run: echo "Hello Dosto"
 
-# actions
-# should be inside the steps
+# steps should be inside the job
+
+# actions should be inside the steps
