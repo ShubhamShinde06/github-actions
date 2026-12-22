@@ -1,4 +1,5 @@
-I from flask import Flask, render_template
+# this code from 
+from flask import Flask, render_template
 app Flask(_name___)
 
 @app.route('/')
